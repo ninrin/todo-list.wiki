@@ -7,4 +7,16 @@ Voici les résultats:
 1/ temps de chargement de 3.67, beaucoup plus que les 3s recommandé pour une bonne expérience utilisateur
 2/ 
 
+<table>
+  <tr>
+    <td>Cell A</td>
+    <td>Cell B</td>
+  </tr>
+  <tr>
+    <td>Cell C</td>
+    <td>Cell D</td>
+  </tr>
+</table>
+
+
 
