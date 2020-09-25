@@ -9,11 +9,12 @@ Voici les résultats:
 
 <table>
   <tr>
-    <td>Cell A</td>
+    <td> todo list</td>
     <td>Cell B</td>
+ <td>Cell B</td>
   </tr>
   <tr>
-    <td>Cell C</td>
+    <td> todo-lit me</td>
     <td>Cell D</td>
   </tr>
 </table>
