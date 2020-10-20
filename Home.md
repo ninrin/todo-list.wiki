@@ -4,7 +4,11 @@ L'outil utilisé sera la console de google chrome, notamment la partie "network"
 
 Voici les résultats:
 ![](https://github.com/ninrin/todo-list/blob/master/img/network.png)
-![](https://github.com/ninrin/todo-list/blob/master/img/network.png)
+![](https://github.com/ninrin/todo-list/blob/master/img/performance_todoMe.png) 
+![](https://github.com/ninrin/todo-list/blob/master/img/todo-app_network.png)
+![](https://github.com/ninrin/todo-list/blob/master/img/todo-app_performance.png)
+
+
 1/ temps de chargement de 3.67, beaucoup plus que les 3s recommandé pour une bonne expérience utilisateur
 2/ 
 
