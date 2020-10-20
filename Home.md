@@ -22,20 +22,20 @@ Voici les résultats:
                 <td> JS memory heap: </td>
             </tr>
             <tr>
-                <td> todo list</td>
-                <td>Cell B</td>
-                <td>Cell B</td>
-                <td>Cell B</td>
-                <td>Cell B</td>
-                <td>Cell B</td>
+                <td> todo list app</td>
+                <td>46.7 kb</td>
+                <td>27 ms</td>
+                <td>34 ms</td>
+                <td>39 ms</td>
+                <td>1.4 Mb - 1.7 Mb</td>
             </tr>
             <tr>
-                <td> todo-lit me</td>
+                <td> todo-list me</td>
                 <td>1.9 MB</td>
                 <td>4.86s</td>
                 <td>1.33s</td>
                 <td>3.67s</td>
-                <td>6.4 MB - 14.2 MB</td>
+                <td>6.4 Mb - 14.2 Mb</td>
             </tr>
         </table>
 
