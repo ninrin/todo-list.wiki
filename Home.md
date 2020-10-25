@@ -50,11 +50,11 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 
  <table>
             <tr>
-                **<td> temps/poids gagné </td>  **
+                <td><b> temps/poids gagné </b></td>
                 <td> performance</td>  
-                **<td> temps/poids gagné </td>  **
+                <td><b> temps/poids gagné </b></td>
                 <td> accessibilité</td>
-                **<td> temps/poids gagné </td> **
+                <td><b> temps/poids gagné </b></td>
                 <td> meilleur pratique </td>
             </tr>
             <tr>
