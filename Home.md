@@ -41,6 +41,6 @@ Voici les résultats:
 
 <h1> comparatif en taille/poids des deux applications </h1>
 
-![](https://github.com/ninrin/todo-list/blob/master/img/todo-app_performance.png)
+![](https://github.com/ninrin/todo-list/blob/master/img/comparatif_poids.png)
 
 On peut voir que notre site concurrent demande beaucoup plus de ressources dans tout les domaines.
