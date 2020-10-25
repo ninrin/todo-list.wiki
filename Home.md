@@ -43,4 +43,32 @@ Voici les résultats:
 
 ![](https://github.com/ninrin/todo-list/blob/master/img/comparatif_poids.png)
 
-On peut voir que notre site concurrent demande beaucoup plus de ressources dans tout les domaines.
+On peut voir que notre site concurrent demande beaucoup plus de ressources dans tout les domaines à l'exception des fichiers CSS.
+
+
+<h1> amélioration possible </h1>
+
+ <table>
+            <tr>
+                <td> temps/poids gagné </td>  
+                <td> performance</td>  
+                <td> temps/poids gagné </td>  
+                <td> accessibilité</td>
+                <td> temps/poids gagné </td> 
+                <td> meilleur pratique </td>
+            </tr>
+            <tr>
+                <td> 
+* Supprimez le JavaScript inutilisé pour réduire les octets consommés par l'activité du réseau, tel que les appels API ou jquery. (
+* 
+
+
+
+
+</td>
+                <td>46.7 kb</td>
+                <td>27 ms</td>
+ 
+            </tr>
+
+</table>
