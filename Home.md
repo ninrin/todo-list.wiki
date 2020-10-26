@@ -67,8 +67,8 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 </tr>
 
 <tr> 
-<td>Mettez à jour pour le protocole HTTP/2 plutôt que le HTTP/1.1, qui bénéficie de nouvelles fonctionnalités qui permettent une améliorations du temps de chargement. Il manque aussi le protocole de chiffrement SSL qui permet de sécurisé les échanges de données en https entre le serveur et le client</tr>
-<tr> protocole/sécurité </td>
+<td>Mettez à jour pour le protocole HTTP/2 plutôt que le HTTP/1.1, qui bénéficie de nouvelles fonctionnalités qui permettent une améliorations du temps de chargement. Il manque aussi le protocole de chiffrement SSL qui permet de sécurisé les échanges de données en https entre le serveur et le client</td>
+<td> protocole/sécurité </td>
 <td> 0.37 s</td>
 </tr>
 
