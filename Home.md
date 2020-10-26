@@ -79,7 +79,7 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 </tr>
 
 <tr>
-<td> </td>
+<td> 34 ressources n'ont pas de cache  </td>
 <td> </td>
 <td> </td>
 </tr>
