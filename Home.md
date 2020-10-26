@@ -50,25 +50,54 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 
  <table>
             <tr>
+                <td><b> Améliorations possible </b></td>
+                <td> type</td>  
                 <td><b> temps/poids gagné </b></td>
-                <td> performance</td>  
-                <td><b> temps/poids gagné </b></td>
-                <td> accessibilité</td>
-                <td><b> temps/poids gagné </b></td>
-                <td> meilleur pratique </td>
             </tr>
-            <tr>
-                <td> 
-* Supprimez le JavaScript inutilisé pour réduire les octets consommés par l'activité du réseau, tel que les appels API ou jquery. (
-* 
+            
+               
+<td> il y a beaucoup trop de format PNG, ce qui n'est pas adapté pour un site web, Les formats d'image tels que JPEG 2000, JPEG XR et WebP offrent souvent une meilleure compression et donc un gain de temps de chargement. Les images sont souvent miniatures de ce que j'ai constaté, le choix d'utiliser une bibliothèque d'images externe tel que font-awesome pourrait aussi être judicieux.</td>
+<td color = 'blue'> Image </td>
+<td> 0.68 </td>  
+         
+<tr>
+ <td> Supprimez le JavaScript inutilisé pour réduire les octets consommés par l'activité du réseau, tel que les appels API ou jquery.</td>
+<td> JS </td>
+<td> 0.24 s </td>
+</tr>
 
+<tr> 
+<td>Mettez à jour pour le protocole HTTP/2 plutôt que le HTTP/1.1, qui bénéficie de nouvelles fonctionnalités qui permettent une améliorations du temps de chargement. Il manque aussi le protocole de chiffrement SSL qui permet de sécurisé les échanges de données en https entre le serveur et le client</tr>
+<tr> protocole/sécurité </td>
+<td> 0.37 s</td>
+</tr>
 
+<tr> 
+<td>13 chaînes de demandes critiques qui sont des ressources externes (font, librairie, API...) dont leur chargement sont considérés comme à prioriser, il serait judicieux de différer leur téléchargement de manière asynchrone. ainsi que d'optimiser leur ordre pour un chargement raccourcir la longueur du chemin critique  </td>
+<td> script </td>
+<td> Latence maximale du chemin critique: 1150 ms</td>
+</tr>
 
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
 
-</td>
-                <td>46.7 kb</td>
-                <td>27 ms</td>
- 
-            </tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
 
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
 </table>
