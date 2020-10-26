@@ -67,7 +67,7 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 </tr>
 
 <tr> 
-<td>Mettez à jour pour le protocole HTTP/2 plutôt que le HTTP/1.1, qui bénéficie de nouvelles fonctionnalités qui permettent une améliorations du temps de chargement. Il manque aussi le protocole de chiffrement SSL qui permet de sécurisé les échanges de données en https entre le serveur et le client</td>
+<td>Mettez à jour pour le protocole HTTP/2 plutôt que le HTTP/1.1, qui bénéficie de nouvelles fonctionnalités qui permettent une améliorations du temps de chargement. Il manque aussi le protocole de chiffrement SSL qui permet de sécurisé les échanges de données en https entre le serveur et le client. La version de Jquery n'est pas à jour, il y a donc 4 failles de sécurités.</td>
 <td> protocole/sécurité </td>
 <td> 0.37 s</td>
 </tr>
@@ -79,25 +79,30 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 </tr>
 
 <tr>
-<td> 34 ressources n'ont pas de cache  </td>
-<td> </td>
-<td> </td>
+<td> 34 ressources n'ont pas de cache Cache TTL, le cache peut être utile pour garder ces ressources lors d'une prochaine visite et donc de considérablement augmenter le temps de chargement pour une future utilisation. </td>
+<td> Gestion du cache </td>
+<td>323 Kb</td>
 </tr>
 
 <tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>Il y a pas mal de problèmes de lisibilité facile a enrayer et ainsi améliorer l'expérience utilisateur ainsi que le référencement SEO, comme:
+1. Le problème de contraste entre l'écriture grise sur fond blanc.
+2. Améliorer la sémantique tel que mettre un titre sur la balise <frame>, une balise <alt> avec sa description, un label associé aux éléments form.
+3. Bien ordonner les titres de manière décroissantes (H1, H2, H3...)
+4. Ajouter un attribut <lang> pour aider à l'interprétation en différentes langues. 
+5 Ajouter un tag <meta name="viewport"> avec un width ou initial-scale pour optimiser le visualisation de l'application sur écran mobile.
+6. Ajouter href avec un lien clair et fonctionnel car les moteurs de recherche les utilises pour un meilleur référencement.
+   </td>
+<td> Accessibilité et SEO </td>
+<td> Optimisation </td>
 </tr>
 
+
 <tr>
-<td> </td>
-<td> </td>
-<td> </td>
-</tr>
-<tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td> 2 requêtes de pubs sur la page sont peuvent être accélérées, chargées plus tôt, parallélisées ou supprimer afin d'accélérer le chargement des annonces. </td>
+<td> optimisation pub </td>
+<td> 2.2 s </td>
 </tr>
 </table>
+
+Pour rajouter, on peut aussi mettre à jour et minifier les codes CSS, JS, HTML pour gagner des lignes et ainsi alléger en poids les fichiers.
