@@ -73,7 +73,7 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 </tr>
 
 <tr> 
-<td>13 chaînes de demandes critiques qui sont des ressources externes (font, librairie, API...) dont leur chargement sont considérés comme à prioriser, il serait judicieux de différer leur téléchargement de manière asynchrone. ainsi que d'optimiser leur ordre pour un chargement raccourcir la longueur du chemin critique  </td>
+<td>13 chaînes de demandes critiques qui sont des ressources externes (font, librairie, API...) dont leur chargement sont considérés comme à prioriser, il serait judicieux de différer leur téléchargement de manière asynchrone. ainsi que d'optimiser leur ordre pour un chargement plus rapide raccourcir la longueur du chemin critique  </td>
 <td> script </td>
 <td> Latence maximale du chemin critique: 1150 ms</td>
 </tr>
@@ -86,12 +86,12 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 
 <tr>
 <td>Il y a pas mal de problèmes de lisibilité facile a enrayer et ainsi améliorer l'expérience utilisateur ainsi que le référencement SEO, comme:
-1. Le problème de contraste entre l'écriture grise sur fond blanc.
-2. Améliorer la sémantique tel que mettre un titre sur la balise <frame>, une balise <alt> avec sa description, un label associé aux éléments form.
-3. Bien ordonner les titres de manière décroissantes (H1, H2, H3...)
-4. Ajouter un attribut <lang> pour aider à l'interprétation en différentes langues. 
-5 Ajouter un tag <meta name="viewport"> avec un width ou initial-scale pour optimiser le visualisation de l'application sur écran mobile.
-6. Ajouter href avec un lien clair et fonctionnel car les moteurs de recherche les utilises pour un meilleur référencement.
+<span>1. Le problème de contraste entre l'écriture grise sur fond blanc.</span>
+<span>2. Améliorer la sémantique tel que mettre un titre sur la balise <frame>, une balise <alt> avec sa description, un label associé aux éléments form.
+<span>3. Bien ordonner les titres de manière décroissantes (H1, H2, H3...).</span>
+<span>4. Ajouter un attribut <lang> pour aider à l'interprétation en différentes langues. </span>
+<span>5. Ajouter un tag <meta name="viewport"> avec un width ou initial-scale pour optimiser le visualisation de l'application sur écran mobile.</span>
+<span>6. Ajouter href avec un lien clair et fonctionnel car les moteurs de recherche les utilises pour un meilleur référencement. </span>
    </td>
 <td> Accessibilité et SEO </td>
 <td> Optimisation </td>
@@ -99,10 +99,10 @@ On peut voir que notre site concurrent demande beaucoup plus de ressources dans 
 
 
 <tr>
-<td> 2 requêtes de pubs sur la page sont peuvent être accélérées, chargées plus tôt, parallélisées ou supprimer afin d'accélérer le chargement des annonces. </td>
+<td> 2 requêtes de pubs sur la page qui peuvent être accélérées, chargées plus tôt, parallélisées ou supprimer afin d'accélérer le chargement des annonces. </td>
 <td> optimisation pub </td>
 <td> 2.2 s </td>
 </tr>
 </table>
 
-Pour rajouter, on peut aussi mettre à jour et minifier les codes CSS, JS, HTML pour gagner des lignes et ainsi alléger en poids les fichiers.
+Pour rajouter, on peut aussi mettre à jour la version et minifier les codes CSS, JS, HTML pour gagner des lignes et ainsi alléger en poids les fichiers.
